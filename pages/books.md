@@ -13,6 +13,10 @@ Some evils should never be woken. Short story prequel to "Everyone Dies."
 
 Seven companions walk a path no one survives.
 
-## [2: Soldier of the Death God](/books/soldier-of-the-death-god)
 
-Sequel to Everyone Dies.
+---
+
+## [Fool's Ransom](/books/fools-ransom)
+
+What would you give up to save your life?
+
